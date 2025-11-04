@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+html{
+    scroll-behavior: smooth;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Monserrat', sans-serif;
+}
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 5px solid #6f6f6f;
+}
+.titre{
+    color: #717171;
+    font-family: 'Playfair', sans-serif;
+    font-size: 30px;
+}
+a{
+    text-decoration: none ;
+    color: #000;
+    margin-right: 10px;
+    border-bottom: 1px solid #000;
+}
+.onglets{
+    margin-top: 3px;
+    margin-left: 300px;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: url(img1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 80px;
+}
+header h1{
+    font-family: 'Playfair', sans-serif;
+font-size: 50px;
+}
+header h4{
+margin-top: -20px;
+font-size: 20px;
+text-align: center;
+border-bottom: 1px solid #fff;
+}
+header button{
+    padding: 10px 20px;
+    background-color: white;
+    color: #000;
+    border: none;
+    font-size: 20px;
+    font-family: 'Playfair', sans-serif;
+    cursor: pointer;
+}
+.main{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.right img{
+    height: 300px;
+    width: 400px;
+    margin-top: 5px;
+}
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.card .left{
+    flex: 0 0 40%;
+    background-color: #000;
+    color: white;
+}
+.card .right{
+    flex: 0 0 30%;
+}
+footer{
+    margin-top: 40px;
+    border-top: 5px solid #6f6f6f;
+    background-color: #000;
+    color: white;
+    padding: 30px 100px;
+}
+.services{
+    margin-top: -10px;
+    display: flex;
+    margin-left: 70px;
+    margin-right: 70px;
+ 
+}
+.service{
+    margin-right: 50px;
+    padding: 10px;
+}
+footer h1{
+    margin-left: 70px;
+    color: white;
+    font-family: 'Playfair', sans-serif;
+    border-bottom: 1px solid #fff;
+    width: 15%;
+}
+#Contact{
+    margin-left: 80px;
+    color: rgb(181, 181, 181);
+}
+@media screen and (max-width:680px) {
+    .onglets{
+        margin-left: 0px;
+        margin-bottom: 20px;
+    }
+    .main .card{
+        margin: 10px;
+    }
+    .main .content .card .right img{
+        height: 200px;
+        width: 100%;
+        margin-top: 0px;
+    }
+    .main .content .card{
+        display: block;
+    }
+    footer{
+        padding: 30px;
+    }
+}
